@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Video Popout",
+  "version": "1.0.0",
+  "description": "Hover any video and click the button to pop it out into a centered overlay that fills the window.",
+  "minimum_chrome_version": "125",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true
+    }
+  ]
+}

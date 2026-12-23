@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+
+# Packaged extension builds and signing keys
+*.crx
+*.pem
+*.zip
