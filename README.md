@@ -46,3 +46,7 @@ Closing the overlay pauses the video.
 ## Permissions
 
 The extension runs on all sites so it can find videos, including ones inside iframes. It makes no network requests and collects no data.
+
+## License
+
+[MIT](LICENSE)
